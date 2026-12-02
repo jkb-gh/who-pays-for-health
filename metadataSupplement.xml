@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<metadataSupplement>
+    <tables>
+        <table dataLocale="en_US" dataSources="ds26" resourceIdentifier="'cas-shared-default','CASUSER','WDI_WIDE','en_US'" tableModifiedTimeStamp="2026-12-01T10:22:41.462Z">
+            <columns>
+                <column dataType="double" format="BEST12." label="Health_Exp_GDP_Pct" xref="Health_Exp_GDP_Pct"/>
+                <column dataType="double" format="BEST12." label="Under5_Mortality_Rate" xref="Under5_Mortality_Rate"/>
+                <column dataType="double" format="BEST12." label="Life_Expectancy" xref="Life_Expectancy"/>
+                <column dataType="double" format="BEST12." label="Poverty_Headcount_Pct" xref="Poverty_Headcount_Pct"/>
+                <column dataType="double" format="BEST12." label="Govt_Health_Share_Pct" xref="Govt_Health_Share_Pct"/>
+                <column dataType="string" label="Era_Bin" xref="Era_Bin"/>
+                <column dataType="double" format="BEST12." label="Year" xref="Year"/>
+                <column dataType="string" label="Country Name" xref="Country Name"/>
+                <column dataType="string" label="Country Code" xref="Country Code"/>
+                <column dataType="string" label="Focus_Group" xref="Focus_Group"/>
+            </columns>
+        </table>
+        <table dataLocale="en_US" dataSources="ds39" resourceIdentifier="'cas-shared-default','CASUSER','WDI_LONG','en_US'" tableModifiedTimeStamp="2026-12-01T10:22:41.637Z">
+            <columns>
+                <column dataType="string" label="Era_Bin" xref="Era_Bin"/>
+                <column dataType="double" format="BEST12." label="Value" xref="Value"/>
+                <column dataType="double" format="BEST12." label="Year" xref="Year"/>
+                <column dataType="string" label="Country Name" xref="Country Name"/>
+                <column dataType="string" label="Country Code" xref="Country Code"/>
+                <column dataType="string" label="Focus_Group" xref="Focus_Group"/>
+                <column dataType="string" label="Series Code" xref="Series Code"/>
+            </columns>
+        </table>
+    </tables>
+    <version>3</version>
+</metadataSupplement>
